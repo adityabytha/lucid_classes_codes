@@ -1,0 +1,59 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day12-24NovCodePDF/HW13
+vhw13
+DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z1 !s110 1765010036
+!i10b 1
+!s100 [YPNf:F4W1^ZlPZ[]zdIZ1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Id4e7dUXILKI;2g_bcKfZ]2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+w1765009669
+8hw13.v
+Fhw13.v
+!i122 0
+L0 1 71
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1765010036.000000
+!s107 hw13.v|
+!s90 -reportprogress|300|hw13.v|+acc|-sv|
+!i113 1
+o+acc -sv
+Z6 tCvgOpt 0
+vtb
+R1
+!i10b 1
+!s100 d=neGFl`KmjdliOCdBS_80
+R2
+IY=L7V<F75@`Q6WIX9dZB?3
+R3
+R0
+w1765010031
+8hw13_tb.v
+Fhw13_tb.v
+!i122 1
+L0 1 17
+R4
+r1
+!s85 0
+31
+R5
+!s107 hw13_tb.v|
+!s90 -reportprogress|300|hw13_tb.v|+acc|
+!i113 1
+o+acc
+R6

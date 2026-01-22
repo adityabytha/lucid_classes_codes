@@ -1,0 +1,85 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day17-10DecCodePDF/CW17
+vdin4_dout4
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1765475215
+!i10b 1
+!s100 LKIbR;N?aiegoDknQaJG63
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IJMhnDn9gFkod82GLHAbc]1
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+w1765470806
+8din4_dout4.v
+Fdin4_dout4.v
+!i122 0
+L0 1 11
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1765475215.000000
+!s107 din4_dout4.v|
+!s90 -reportprogress|300|din4_dout4.v|+acc|-sv|
+!i113 1
+Z7 o+acc -sv
+Z8 tCvgOpt 0
+vdin4_dout8
+R1
+R2
+!i10b 1
+!s100 RIjB]WD?]mMYd[haXOzOP3
+R3
+IF=f;K89cG:N_FN?dPAc`Y0
+R4
+S1
+R0
+w1765474713
+8din4_dout8.v
+Fdin4_dout8.v
+!i122 1
+L0 1 36
+R5
+r1
+!s85 0
+31
+R6
+!s107 din4_dout8.v|
+!s90 -reportprogress|300|din4_dout8.v|+acc|-sv|+define+V1|
+!i113 1
+R7
+!s92 +acc -sv +define+V1
+R8
+vtb
+!s110 1765475216
+!i10b 1
+!s100 3]oMZ_6WQTAdX9`mDJ7BX3
+R3
+I^MhFT]ozb6H02cR>;jUgb1
+R4
+R0
+w1765475212
+8din4_dout8_tb.v
+Fdin4_dout8_tb.v
+!i122 2
+L0 1 28
+R5
+r1
+!s85 0
+31
+R6
+!s107 din4_dout8_tb.v|
+!s90 -reportprogress|300|din4_dout8_tb.v|+acc|
+!i113 1
+o+acc
+R8

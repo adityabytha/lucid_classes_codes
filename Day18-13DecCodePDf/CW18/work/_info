@@ -1,0 +1,81 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day18-13DecCodePDf/CW18
+vmahesh2
+Z1 !s110 1767273204
+!i10b 1
+!s100 l@]oJWNUgdBFFIGdeQE:33
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Id;FHLNHVXaJF0jVU]dK=X1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1765908954
+8mahesh2.v
+Fmahesh2.v
+!i122 0
+L0 1 16
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1767273204.000000
+!s107 mahesh2.v|
+!s90 -reportprogress|300|mahesh2.v|+acc|
+!i113 1
+Z6 o+acc
+Z7 tCvgOpt 0
+vpiso
+R1
+!i10b 1
+!s100 Fj=WKQQ[8W7CT4I^J`CZO1
+R2
+I2fPkeRe5iQh?8];NndkfC3
+R3
+R0
+w1765909215
+8piso.v
+Fpiso.v
+!i122 1
+L0 1 31
+R4
+r1
+!s85 0
+31
+R5
+!s107 piso.v|
+!s90 -reportprogress|300|piso.v|+acc|+define+V2|
+!i113 1
+R6
+!s92 +acc +define+V2
+R7
+vtb
+R1
+!i10b 1
+!s100 co=_<[ann2@T8z@^aHFk`2
+R2
+IdDMgo<Pez4BdXeznhznH91
+R3
+R0
+w1765907439
+8piso_tb.v
+Fpiso_tb.v
+!i122 2
+L0 1 30
+R4
+r1
+!s85 0
+31
+R5
+!s107 piso_tb.v|
+!s90 -reportprogress|300|piso_tb.v|+acc|
+!i113 1
+R6
+R7

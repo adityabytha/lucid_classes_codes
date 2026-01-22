@@ -1,0 +1,33 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day14-1DecCodePDf/CW14
+vtb
+!s110 1764955733
+!i10b 1
+!s100 cP;WCTcP=R28^=cL7Tic52
+!s11b Dg1SIo80bB@j0V0VzS_@n1
+IMCgGkcA7]H6K7@]MW_=dH0
+VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1764955728
+8test.v
+Ftest.v
+!i122 0
+L0 1 10
+OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1764955732.000000
+!s107 test.v|
+!s90 -reportprogress|300|test.v|
+!i113 1
+tCvgOpt 0

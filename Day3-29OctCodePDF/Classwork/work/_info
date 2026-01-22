@@ -1,0 +1,209 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day3-29OctCodePDF/Classwork
+vcomp1
+Z1 !s110 1761816761
+!i10b 1
+!s100 _3C^Mn2eo=]BDz5:e>?@S0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I5;VaG<Kh[^]T3^7[Bc87X1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1761810287
+8comp1.v
+Fcomp1.v
+!i122 24
+L0 1 14
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1761816761.000000
+!s107 comp1.v|
+!s90 -reportprogress|300|comp1.v|
+!i113 1
+Z6 tCvgOpt 0
+vcomp2
+R1
+!i10b 1
+!s100 Q:W5SIMkI9Kh>jBn<lk;J1
+R2
+IXEe9mG^8O<7L>6NaQNlcl2
+R3
+R0
+w1761811340
+8comp2.v
+Fcomp2.v
+!i122 25
+L0 1 26
+R4
+r1
+!s85 0
+31
+R5
+!s107 comp2.v|
+!s90 -reportprogress|300|comp2.v|
+!i113 1
+R6
+vcomp4
+!s110 1761816762
+!i10b 1
+!s100 mCF1OYQ[`Jc_CAbn?EHf71
+R2
+IYk?b:;?UBmDi9<MBRd28i0
+R3
+R0
+w1761816720
+8comp4.v
+Fcomp4.v
+!i122 26
+L0 1 11
+R4
+r1
+!s85 0
+31
+!s108 1761816762.000000
+!s107 comp4.v|
+!s90 -reportprogress|300|comp4.v|
+!i113 1
+R6
+vcomp8
+!s110 1761817013
+!i10b 1
+!s100 UC8mH@A@UTGZ]oDiImzjD1
+R2
+IM]o83Wz=1?M70DbLJc`772
+R3
+R0
+w1761816917
+8comp8.v
+Fcomp8.v
+!i122 28
+L0 1 9
+R4
+r1
+!s85 0
+31
+!s108 1761817012.000000
+!s107 comp8.v|
+!s90 -reportprogress|300|comp8.v|
+!i113 1
+R6
+vmux
+!s110 1761816760
+!i10b 1
+!s100 T:GM3<F8OUNh^4JCGFbG11
+R2
+Ij1<So2W4W7bAceFlb4eK:1
+R3
+R0
+w1761811993
+8mux.v
+Fmux.v
+!i122 22
+Z7 L0 1 10
+R4
+r1
+!s85 0
+31
+Z8 !s108 1761816760.000000
+!s107 mux.v|
+!s90 -reportprogress|300|mux.v|
+!i113 1
+R6
+vmux3
+R1
+!i10b 1
+!s100 2PP^[[3NjC05bzX2kbXMk0
+R2
+I_<d[lHAcXUO0>DVOFdlTz0
+R3
+R0
+w1761812122
+8mux3.v
+Fmux3.v
+!i122 23
+R7
+R4
+r1
+!s85 0
+31
+R8
+!s107 mux3.v|
+!s90 -reportprogress|300|mux3.v|
+!i113 1
+R6
+vtb
+Z9 !s110 1761818097
+!i10b 1
+!s100 I0;Zo3:3cnM998c8ng96n0
+R2
+IeIlo5SBUf6QZU=E_^UH9K1
+R3
+R0
+w1761818094
+8todtom_v2_tb.v
+Ftodtom_v2_tb.v
+!i122 40
+L0 1 22
+R4
+r1
+!s85 0
+31
+Z10 !s108 1761818097.000000
+!s107 todtom_v2_tb.v|
+!s90 -reportprogress|300|todtom_v2_tb.v|
+!i113 1
+R6
+vtodtom
+!s110 1761817520
+!i10b 1
+!s100 [_Dmb6Q7^e]2:U_@:=dIc1
+R2
+IN`nVF>I@WDg9SQ0IF1X];2
+R3
+R0
+w1761817303
+8todtom.v
+Ftodtom.v
+!i122 34
+L0 1 18
+R4
+r1
+!s85 0
+31
+!s108 1761817520.000000
+!s107 todtom.v|
+!s90 -reportprogress|300|todtom.v|
+!i113 1
+R6
+vtodtom_lastday
+R9
+!i10b 1
+!s100 cV2FG<ZTAjQa7ZCEgAX2=0
+R2
+IF6@^8_YL<9jM9Zl5H9^FZ1
+R3
+R0
+w1761817929
+8todtom_v2.v
+Ftodtom_v2.v
+!i122 39
+L0 1 12
+R4
+r1
+!s85 0
+31
+R10
+!s107 todtom_v2.v|
+!s90 -reportprogress|300|todtom_v2.v|
+!i113 1
+R6

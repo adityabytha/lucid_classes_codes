@@ -1,0 +1,7 @@
+always@(posedge clk or posedge rst) begin
+	if(rst) box9 <= 8'bxxxx_xxxx;
+	else
+		case(state)
+			EMPTY,PARTIAL: if (wr && wrptr==9) box9 <= din;
+		endcase
+end

@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day12-24NovCodePDF/HW12
+vhw12
+Z1 !s110 1764337661
+!i10b 1
+!s100 O]ohkXYVoUfjXUL:Z@Sj>3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I_L:2QeL72QHAgaFA`2AWX2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1764337657
+8hw12.v
+Fhw12.v
+!i122 0
+L0 1 51
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1764337660.000000
+!s107 hw12.v|
+!s90 -reportprogress|300|hw12.v|+acc|
+!i113 1
+Z5 o+acc
+Z6 tCvgOpt 0
+vtb
+R1
+!i10b 1
+!s100 7`^SQ5m4=E=H0EQ[b;1h@0
+R2
+IaX_WKfo@MOJlcU4T`E1RO1
+R3
+R0
+w1764092662
+8hw12_tb.v
+Fhw12_tb.v
+!i122 1
+L0 1 16
+R4
+r1
+!s85 0
+31
+!s108 1764337661.000000
+!s107 hw12_tb.v|
+!s90 -reportprogress|300|hw12_tb.v|+acc|
+!i113 1
+R5
+R6

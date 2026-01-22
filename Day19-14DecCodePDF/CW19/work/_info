@@ -1,0 +1,60 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day19-14DecCodePDF/CW19
+vhw10
+DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1766680146
+!i10b 1
+!s100 QSbL1k1`icAhW:Q`g1Qj?0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I5l:i`9n`j@Nd2OAYb8lWD3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+w1766679050
+8hw10.v
+Fhw10.v
+!i122 0
+L0 1 81
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z4 !s108 1766680146.000000
+!s107 hw10.v|
+!s90 -reportprogress|300|hw10.v|-sv|+acc|+define+V2|
+!i113 1
+o-sv +acc
+!s92 -sv +acc +define+V2
+Z5 tCvgOpt 0
+vtb
+!s110 1766680147
+!i10b 1
+!s100 0W:mY6J6QZU>]edU4W3R?3
+R1
+IC65gUG3MnQPZ=SFcQ3`a22
+R2
+R0
+w1766679147
+8hw10_tb.v
+Fhw10_tb.v
+!i122 1
+L0 1 17
+R3
+r1
+!s85 0
+31
+R4
+!s107 hw10_tb.v|
+!s90 -reportprogress|300|hw10_tb.v|+acc|
+!i113 1
+o+acc
+R5

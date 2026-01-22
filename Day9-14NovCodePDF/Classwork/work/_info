@@ -1,0 +1,77 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day9-14NovCodePDF/Classwork
+vdlatch
+Z1 !s110 1763283295
+!i10b 1
+!s100 aH_A?`7okS7XWi2MeWLDM3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I=5Sl2iU`VWKhiCMi@iX=c0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1763282636
+8dlatch.v
+Fdlatch.v
+!i122 1
+L0 1 14
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1763283295.000000
+!s107 dlatch.v|
+!s90 -reportprogress|300|dlatch.v|
+!i113 1
+Z6 tCvgOpt 0
+vlatch
+R1
+!i10b 1
+!s100 CPk`en86d>]16RhHg9LfK0
+R2
+IBQB6O2ZfJO=@H2ZEh15Dc3
+R3
+R0
+w1763232457
+8latch.v
+Flatch.v
+!i122 0
+L0 1 10
+R4
+r1
+!s85 0
+31
+R5
+!s107 latch.v|
+!s90 -reportprogress|300|latch.v|
+!i113 1
+R6
+vtb
+R1
+!i10b 1
+!s100 K3A[6kiaFF6I`>bTEKnVi3
+R2
+IhG6;_l:>MnUlO=@@ZTB1L2
+R3
+R0
+w1763283262
+8dlatch_tb.v
+Fdlatch_tb.v
+!i122 2
+L0 1 20
+R4
+r1
+!s85 0
+31
+R5
+!s107 dlatch_tb.v|
+!s90 -reportprogress|300|dlatch_tb.v|
+!i113 1
+R6

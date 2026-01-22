@@ -1,0 +1,55 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day10/Homework
+vhw7
+!s110 1763484889
+!i10b 1
+!s100 li`[B564SXZdSFI`IKagF3
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IPH;b]9E3d]nUQ;5;:YBfC3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1763484691
+8hw7.v
+Fhw7.v
+!i122 0
+L0 1 15
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z4 !s108 1763484889.000000
+!s107 hw7.v|
+!s90 -reportprogress|300|hw7.v|
+!i113 1
+Z5 tCvgOpt 0
+vtb
+!s110 1763484890
+!i10b 1
+!s100 VXdaWn3]SS9=d2K7GIQm90
+R1
+IDWj5<7jXNacaiXJP5abiG3
+R2
+R0
+w1763484885
+8hw7_tb.v
+Fhw7_tb.v
+!i122 1
+L0 1 19
+R3
+r1
+!s85 0
+31
+R4
+!s107 hw7_tb.v|
+!s90 -reportprogress|300|hw7_tb.v|
+!i113 1
+R5

@@ -1,0 +1,22 @@
+module hw1(cout,sum,a,b);
+	input a,b;
+	output cout,sum;
+	
+	xor G1(sum,a,b);
+	and G2(cout,a,b);
+	
+endmodule
+
+module tb;
+	reg a,b;
+	wire sum,cout;
+	
+	hw1 dut (cout,sum,a,b);
+	initial begin
+		repeat(20) begin
+			{a,b} = $random;
+			#1;
+			$display(a,b,,cout,sum);
+		end
+	end
+endmodule

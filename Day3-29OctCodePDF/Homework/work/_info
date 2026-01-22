@@ -1,0 +1,187 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day3-29OctCodePDF/Homework
+vcomp1
+Z1 !s110 1761819992
+!i10b 1
+!s100 _3C^Mn2eo=]BDz5:e>?@S0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I5;VaG<Kh[^]T3^7[Bc87X1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1761810287
+8comp1.v
+Fcomp1.v
+!i122 11
+L0 1 14
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1761819991.000000
+!s107 comp1.v|
+!s90 -reportprogress|300|comp1.v|
+!i113 1
+Z6 tCvgOpt 0
+vcomp2
+R1
+!i10b 1
+!s100 aXH[aYoUmZ?O;=2`IEA[_1
+R2
+IHi?_Jj:AV8gnUTDSfD60T2
+R3
+R0
+w1761811843
+8comp2_again.v
+Fcomp2_again.v
+!i122 12
+L0 1 12
+R4
+r1
+!s85 0
+31
+Z7 !s108 1761819992.000000
+!s107 comp2_again.v|
+!s90 -reportprogress|300|comp2_again.v|
+!i113 1
+R6
+vcomp4
+R1
+!i10b 1
+!s100 mCF1OYQ[`Jc_CAbn?EHf71
+R2
+IYk?b:;?UBmDi9<MBRd28i0
+R3
+R0
+w1761816720
+8comp4.v
+Fcomp4.v
+!i122 13
+L0 1 11
+R4
+r1
+!s85 0
+31
+R7
+!s107 comp4.v|
+!s90 -reportprogress|300|comp4.v|
+!i113 1
+R6
+vhw1
+!s110 1761818697
+!i10b 1
+!s100 S;j3GUVh2SZe[m9c=?<da0
+R2
+Ic2djc[IhR4_DH:7PmfB=I1
+R3
+R0
+w1761818547
+8hw1.v
+Fhw1.v
+!i122 0
+L0 3 8
+R4
+r1
+!s85 0
+31
+!s108 1761818697.000000
+!s107 hw1.v|
+!s90 -reportprogress|300|hw1.v|
+!i113 1
+R6
+vhw2
+Z8 !s110 1761819991
+!i10b 1
+!s100 hOKDTAm9=9@XcfGP?U1A20
+R2
+ITjYgOX1On74;3Xe9C7^210
+R3
+R0
+w1761819571
+8hw2.v
+Fhw2.v
+!i122 9
+L0 2 11
+R4
+r1
+!s85 0
+31
+R5
+!s107 hw2.v|
+!s90 -reportprogress|300|hw2.v|
+!i113 1
+R6
+vmux
+Z9 !s110 1761819993
+!i10b 1
+!s100 T:GM3<F8OUNh^4JCGFbG11
+R2
+Ij1<So2W4W7bAceFlb4eK:1
+R3
+R0
+w1761811993
+8mux.v
+Fmux.v
+!i122 14
+Z10 L0 1 10
+R4
+r1
+!s85 0
+31
+R7
+!s107 mux.v|
+!s90 -reportprogress|300|mux.v|
+!i113 1
+R6
+vmux3
+R9
+!i10b 1
+!s100 2PP^[[3NjC05bzX2kbXMk0
+R2
+I_<d[lHAcXUO0>DVOFdlTz0
+R3
+R0
+w1761812122
+8mux3.v
+Fmux3.v
+!i122 15
+R10
+R4
+r1
+!s85 0
+31
+!s108 1761819993.000000
+!s107 mux3.v|
+!s90 -reportprogress|300|mux3.v|
+!i113 1
+R6
+vtb
+R8
+!i10b 1
+!s100 ]@OhmOGGB3Xik<SoZ>hiZ2
+R2
+I>l:=WNQWO4U88OzH8[emQ1
+R3
+R0
+w1761819988
+8hw2_tb.v
+Fhw2_tb.v
+!i122 10
+L0 1 18
+R4
+r1
+!s85 0
+31
+R5
+!s107 hw2_tb.v|
+!s90 -reportprogress|300|hw2_tb.v|
+!i113 1
+R6

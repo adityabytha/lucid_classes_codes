@@ -1,0 +1,77 @@
+m255
+K3
+13
+cModel Technology
+Z0 dT:\1LucidVLSI\1Verilog\Verilog97\Day1-22Oct\Counting1s_100
+vcomp1
+InWSSf_nRI97BGVdG5lfPD3
+VQR>2IMZ7Q9ho[l2n[Zk=^3
+w1761149263
+8comp1.v
+Fcomp1.v
+L0 1
+Z1 OV;L;6.3g_p1;37
+r1
+31
+o-O0
+!s85 0
+vcomp2
+I6=0TAg3P3Q?2>VK`UlP2;2
+VKJX:QV5LMN5>9WV[?YI0a2
+w1761149339
+8comp2.v
+Fcomp2.v
+L0 1
+R1
+r1
+31
+o-O0
+!s85 0
+vcomp4
+ICEhzEZNMDeeCARWdZL@dW0
+V?`RTZ4jb1HbfFgf1I<K>G3
+w1761149365
+8comp4.v
+Fcomp4.v
+L0 1
+R1
+r1
+31
+o-O0
+!s85 0
+vmux
+IV9cBEZZ[oROcn[]=BLJk;2
+VhLoQnW[U:HDjmg>lDJk;g0
+w1761145706
+8mux.v
+Fmux.v
+L0 1
+R1
+r1
+31
+o-O0
+!s85 0
+vmux3
+I[mJ1_dZnTDOd0WT5M`WCT2
+V7<37R3X@IQ=dc=9^j92V`2
+w1761149285
+8mux3.v
+Fmux3.v
+L0 1
+R1
+r1
+31
+o-O0
+!s85 0
+vtb
+Ili0jF4WJN1j58`J9NgQCV0
+VV@Xn<HnSRM[I5c1?BH]3a3
+w1761149422
+8comp4_tb.v
+Fcomp4_tb.v
+L0 1
+R1
+r1
+!s85 0
+31
+o-O0

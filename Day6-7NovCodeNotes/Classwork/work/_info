@@ -1,0 +1,55 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adity/OneDrive/Desktop/LucidVLSI - verilog course/Day6-7NovCodeNotes/Classwork
+vpenta_ha
+!s110 1762616393
+!i10b 1
+!s100 X[I1BEKD5UUl4I`i6Z[W`0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IFmKG0W8deHj?nRC:;P]5`0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1762616391
+8penta_ha.v
+Fpenta_ha.v
+!i122 0
+L0 1 15
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1762616393.000000
+!s107 penta_ha.v|
+!s90 -reportprogress|300|penta_ha.v|
+!i113 1
+Z4 tCvgOpt 0
+vtb
+!s110 1762616394
+!i10b 1
+!s100 W[V<ILzk72a0nS::NRjV62
+R1
+IX@PE>Unh_0ol>29iIY89b2
+R2
+R0
+w1762616363
+8penta_ha_tb.v
+Fpenta_ha_tb.v
+!i122 1
+L0 1 16
+R3
+r1
+!s85 0
+31
+!s108 1762616394.000000
+!s107 penta_ha_tb.v|
+!s90 -reportprogress|300|penta_ha_tb.v|
+!i113 1
+R4
